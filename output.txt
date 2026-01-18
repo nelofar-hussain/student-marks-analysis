@@ -1,0 +1,20 @@
+Student Name: Ali
+Obtained Marks: 450
+Percentage: 90.0%
+Grade: A
+-------------------------
+Student Name: Sara
+Obtained Marks: 380
+Percentage: 76.0%
+Grade: B
+-------------------------
+Student Name: Ahmed
+Obtained Marks: 420
+Percentage: 84.0%
+Grade: A
+-------------------------
+Student Name: Fatima
+Obtained Marks: 470
+Percentage: 94.0%
+Grade: A
+-------------------------
